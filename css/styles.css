@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+}
+
+.contenedor {
+    width: 90%;
+    margin: auto;
+}
+
+.productos {
+    display: flex;
+    gap: 10px;
+}
+
+.producto {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 0 10px #ccc;
+}
+
+button {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #218838;
+}
+
+.img-producto {
+    height: 250px;      /* Ajusta la altura aquí */
+    width: 50%;
+    object-fit: cover;  /* Recorta sin deformar */
+}
+
+.titulo-producto {
+    min-height: 38px;   /* fuerza misma altura */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Imagen del producto */
+.img-producto {
+    height: 300px;
+    object-fit: cover;
+}
+
+/* Título del producto */
+.titulo-producto {
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Precio */
+.precio-producto {
+    color: #198754;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+/* Card efecto hover */
+.card-producto {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-producto:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+
+
+
+
+
